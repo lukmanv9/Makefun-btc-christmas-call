@@ -12,11 +12,11 @@ A short, evidence-based Bitcoin outlook that ends with one price call for Christ
 
 ## How it works
 
-`main.ts` writes the analysis to `/output/entry.txt` (788 characters, inside the 1–800 gate). The text is baked in as a constant because the grading sandbox has no network — every figure in it was verified against public sources at build time:
+`main.ts` writes the analysis to `/output/entry.txt` (782 characters, inside the 1–800 gate). The text is baked in as a constant because the grading sandbox has no network — every figure in it was verified against public sources at build time:
 
-- **Price:** BTC $47,322 on 7 Dec 2026 (CoinGecko; Coinbase agreed at $47,266), down 37.5% in 30 days and 62.5% below the $126,080 all-time high of 6 Oct 2025.
-- **Driver:** US spot Bitcoin ETFs lost a record $6.2bn in November 2026 and $1.38bn in the first four December sessions (Farside Investors / TFTC), with BlackRock's IBIT alone down $1.1bn; 4 Dec fell 13.9%, the second-worst day since the ETFs launched.
-- **Counterweight:** new supply is capped at 450 BTC/day since the April 2024 halving, and the washout leaves BTC deeply oversold — the base case is a relief bounce into Christmas, amplified by thin holiday liquidity.
+- **Price:** BTC $46,810 on 8 Dec 2026 (CoinGecko, live check 08:08 WIB; +1.7% in 24h), down 38.1% in 30 days and 62.9% below the $126,080 all-time high of 6 Oct 2025.
+- **Driver:** US spot Bitcoin ETFs lost a record $6.2bn in November 2026 and $1.38bn in early December (Farside Investors / TFTC), with BlackRock's IBIT alone down $1.13bn; 4 Dec fell 13.9%, the 2nd-worst day since the ETFs launched.
+- **Counterweight:** 2 Dec saw a $190.2m inflow, ending a 10-day outflow streak — the first sign selling is exhausting. New supply is capped at 450 BTC/day since the April 2024 halving — the base case is a relief bounce into Christmas, amplified by thin holiday liquidity.
 - **Falsification:** the call is wrong if ETF outflows stay above $500m a day or a macro shock hits; wrong the other way if flows flip positive for a full week.
 
 ## Run it
